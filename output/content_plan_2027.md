@@ -45,8 +45,17 @@ The YouTube Target is chosen on purpose: **1,000 subscribers + 4,000 watch hours
 | Goal | Floor | Target | Stretch |
 |---|---|---|---|
 | **Sales calls booked from content** (total for the year) | 50 | **120** | 250 |
-| **New clients from content** | *[set once we know your close rate]* | | |
-| **Revenue from content-sourced clients** | *[set once we know your price]* | | |
+| **New clients from content** (at a 20% close rate) | 10 | **24** | 50 |
+| **Revenue from content-sourced clients** (at $2,500 base offer) | $25,000 | **$60,000** | $125,000 |
+
+**How the money math works (working backward):**
+calls booked × close rate = clients, and clients × price = revenue.
+For the Target: 120 calls × 20% = 24 clients, and 24 × $2,500 = **$60,000**.
+
+- **The 20% close rate is an assumption** until you track your real one. Log every call and whether it closed.
+- **Two levers raise revenue without more content:**
+  - Close rate: closing 30% instead of 20% adds about $30k on the same calls.
+  - Price or recurring revenue: a monthly retainer on top of the $2,500 setup multiplies everything.
 
 Calls booked is the number to watch most closely. Followers are only useful if some of them become calls.
 
