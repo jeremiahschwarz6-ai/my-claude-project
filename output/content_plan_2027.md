@@ -59,6 +59,33 @@ For the Target: 120 calls × 20% = 24 clients, and 24 × $2,500 = **$60,000**.
 
 Calls booked is the number to watch most closely. Followers are only useful if some of them become calls.
 
+### The big goal: $600,000+ in 2027
+
+**The honest gap:** at $2,500 one-time, the content plan's Target ($60k) is about **10% of the goal**. Getting to $600k on the current offer would take **240 clients**: about 20 new clients and 24 sales calls every week, and you'd have to build all of those systems yourself. More content alone won't close that gap. **The offer itself needs to change.**
+
+**Four ways to structure the offer.** Each row is what it takes to hit $600k in 2027. Clients are assumed to sign evenly through the year, so each one pays its monthly fee for about 6 months in 2027 on average.
+
+| Scenario | Offer | Clients needed | Per month | Calls needed (close rate) | Per week | Monthly income by Dec 2027 |
+|---|---|---|---|---|---|---|
+| A. Today | $2,500 one-time | 240 | 20 | 1,200 (20%) | 24 | $0 |
+| B. Add a retainer | $2,500 + $1,000/mo | 71 | 6 | 282 (25%) | 6 | ~$70k |
+| C. Raise setup + retainer | $5,000 + $1,000/mo | 55 | 4–5 | 218 (25%) | 4–5 | ~$55k |
+| D. Premium | $7,500 + $1,500/mo | 36 | 3 | 121 (30%) | 2–3 | ~$55k |
+
+*"Monthly income by Dec 2027" is the retainer money coming in each month by year end, assuming no client cancels. Read it as an upper bound.*
+
+**What the table shows:**
+1. **A monthly retainer is the biggest lever.** It turns a one-time $2,500 into $8,500–$16,500 per client in the first year. You also go into 2028 already earning $55k+ a month instead of starting from zero.
+2. **Scenario D needs only ~120 calls,** which is exactly the content plan's Target. Content alone could fund the $600k goal if the offer is premium. A higher price also tends to raise the close rate, because buyers take a bigger investment more seriously.
+3. **Delivery is the hidden limit.** 3–6 new builds a month plus supporting 30–70 retainer clients is real work. Plan for templates and a reusable build by mid-year, and probably a first hire or contractor.
+
+**Don't rely on content alone.** Content takes months to build momentum, so Q1–Q2 revenue should also come from:
+- **Direct outreach:** DMs and emails to brokerages and lenders, using your videos as proof.
+- **Referrals:** ask every client for 2 introductions.
+- **Partnerships:** CRM consultants, brokerage coaches and lender networks who can send you clients.
+
+**Revenue checkpoints (Scenario C path):** about $60k by Mar 31, $200k by Jun 30, $380k by Sep 30, **$600k+ by Dec 31**. It speeds up as retainers stack.
+
 ### Quarterly checkpoints (Target path)
 | By | YouTube subs | @kesto_marketing | @jeremiah.schwarz | Calls booked (to date) | What should be true |
 |---|---|---|---|---|---|
