@@ -42,49 +42,57 @@ Hit the effort goals every week and the results follow. Each result goal has thr
 The YouTube Target is chosen on purpose: **1,000 subscribers + 4,000 watch hours** is the bar to join the YouTube Partner Program, which lets you earn money from ads. That makes it a good, clear milestone for the year.
 
 ### Business goals (the ones that actually matter)
+Offer: **$2,500/month recurring.** Clients are assumed to sign evenly through the year and keep paying (no cancellations).
+
 | Goal | Floor | Target | Stretch |
 |---|---|---|---|
 | **Sales calls booked from content** (total for the year) | 50 | **120** | 250 |
-| **New clients from content** (at a 20% close rate) | 10 | **24** | 50 |
-| **Revenue from content-sourced clients** (at $2,500 base offer) | $25,000 | **$60,000** | $125,000 |
+| **New clients** (at a 20% close rate) | 10 | **24** | 50 |
+| **Monthly recurring revenue (MRR) on Dec 31** | $25,000 | **$60,000** | $125,000 |
+| **Annual run rate on Dec 31** (MRR × 12) | $300,000 | **$720,000** | $1,500,000 |
+| **Cash collected during 2027** | ~$160,000 | **~$390,000** | ~$810,000 |
 
 **How the money math works (working backward):**
-calls booked × close rate = clients, and clients × price = revenue.
-For the Target: 120 calls × 20% = 24 clients, and 24 × $2,500 = **$60,000**.
+calls booked × close rate = clients, and clients × $2,500 = monthly revenue.
+For the Target: 120 calls × 20% = 24 clients, and 24 × $2,500 = **$60,000 a month**.
 
 - **The 20% close rate is an assumption** until you track your real one. Log every call and whether it closed.
-- **Two levers raise revenue without more content:**
-  - Close rate: closing 30% instead of 20% adds about $30k on the same calls.
-  - Price or recurring revenue: a monthly retainer on top of the $2,500 setup multiplies everything.
+- **Cancellations are left out.** Some clients will leave, so sign roughly 15% more than the number you need.
 
 Calls booked is the number to watch most closely. Followers are only useful if some of them become calls.
 
 ### The big goal: $600,000+ in 2027
 
-**The honest gap:** at $2,500 one-time, the content plan's Target ($60k) is about **10% of the goal**. Getting to $600k on the current offer would take **240 clients**: about 20 new clients and 24 sales calls every week, and you'd have to build all of those systems yourself. More content alone won't close that gap. **The offer itself needs to change.**
+**"$600K by the end of the year" can mean two different things, and they need different amounts of work:**
 
-**Four ways to structure the offer.** Each row is what it takes to hit $600k in 2027. Clients are assumed to sign evenly through the year, so each one pays its monthly fee for about 6 months in 2027 on average.
+| | **Goal 1: a $600K/year business by Dec 31** | **Goal 2: $600K actually collected in 2027** |
+|---|---|---|
+| What it means | On Dec 31 you're earning $50K a month, which is $600K a year | $600K lands in your bank account between Jan 1 and Dec 31 |
+| Paying clients on Dec 31 | **20** | **37** |
+| New clients per month | ~1.7 | ~3 |
+| Sales calls (20% close rate) | ~100 / year (~2 a week) | ~185 / year (~4 a week) |
+| Cash collected in 2027 | ~$325K | **~$600K** |
+| Monthly revenue on Dec 31 | $50K | ~$92K (~$1.1M a year) |
+| With ~15% cancellations, sign | ~23 | ~43 |
 
-| Scenario | Offer | Clients needed | Per month | Calls needed (close rate) | Per week | Monthly income by Dec 2027 |
-|---|---|---|---|---|---|---|
-| A. Today | $2,500 one-time | 240 | 20 | 1,200 (20%) | 24 | $0 |
-| B. Add a retainer | $2,500 + $1,000/mo | 71 | 6 | 282 (25%) | 6 | ~$70k |
-| C. Raise setup + retainer | $5,000 + $1,000/mo | 55 | 4–5 | 218 (25%) | 4–5 | ~$55k |
-| D. Premium | $7,500 + $1,500/mo | 36 | 3 | 121 (30%) | 2–3 | ~$55k |
+**Why they're different:** money collected depends on *when* each client signs. A client who signs in January pays you 12 times in 2027, while one who signs in November pays twice. To have $600K in the bank by Dec 31, you need clients signed early and more of them.
 
-*"Monthly income by Dec 2027" is the retainer money coming in each month by year end, assuming no client cancels. Read it as an upper bound.*
+**The good news:** the content plan's Target (120 calls → 24 clients) **already beats Goal 1**, landing at $60K a month ($720K a year). For Goal 2, add direct outreach and referrals on top of content to get about 4 calls a week.
 
-**What the table shows:**
-1. **A monthly retainer is the biggest lever.** It turns a one-time $2,500 into $8,500–$16,500 per client in the first year. You also go into 2028 already earning $55k+ a month instead of starting from zero.
-2. **Scenario D needs only ~120 calls,** which is exactly the content plan's Target. Content alone could fund the $600k goal if the offer is premium. A higher price also tends to raise the close rate, because buyers take a bigger investment more seriously.
-3. **Delivery is the hidden limit.** 3–6 new builds a month plus supporting 30–70 retainer clients is real work. Plan for templates and a reusable build by mid-year, and probably a first hire or contractor.
-
-**Don't rely on content alone.** Content takes months to build momentum, so Q1–Q2 revenue should also come from:
+**Don't rely on content alone.** Content takes months to build momentum, so Q1–Q2 clients should also come from:
 - **Direct outreach:** DMs and emails to brokerages and lenders, using your videos as proof.
 - **Referrals:** ask every client for 2 introductions.
 - **Partnerships:** CRM consultants, brokerage coaches and lender networks who can send you clients.
 
-**Revenue checkpoints (Scenario C path):** about $80k by Mar 31, $200k by Jun 30, $380k by Sep 30, **$600k+ by Dec 31**. It speeds up as retainers stack.
+**Delivery is the hidden limit.** 20–40 clients on monthly retainers means ongoing support plus 2–3 new builds a month. Plan for a reusable build template by mid-year, and probably a first contractor.
+
+**Revenue checkpoints:**
+| By | Goal 1: clients / MRR | Goal 2: clients / MRR / cash collected so far |
+|---|---|---|
+| Mar 31 | 5 / $12.5K | 9 / $23K / ~$46K |
+| Jun 30 | 10 / $25K | 18 / $46K / ~$160K |
+| Sep 30 | 15 / $37.5K | 28 / $69K / ~$345K |
+| **Dec 31** | **20 / $50K** | **37 / $92K / ~$600K** |
 
 ### Quarterly checkpoints (Target path)
 | By | YouTube subs | @kesto_marketing | @jeremiah.schwarz | Calls booked (to date) | What should be true |
