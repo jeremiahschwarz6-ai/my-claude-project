@@ -17,15 +17,7 @@
   0.48,
   0.3
  ],
- "cold_open": [
-  133.6,
-  150.2
- ],
  "remove": [
-  {
-   "near": 0.0,
-   "phrase": "In 2027, I am going to be getting three clients and"
-  },
   {
    "near": 287.0,
    "phrase": "a whole three,"
@@ -45,7 +37,7 @@
  ],
  "chapters": [
   {
-   "at": 4.8,
+   "at": 0.0,
    "title": "My 2027 goal"
   },
   {
@@ -91,7 +83,7 @@
  ],
  "overlays": [
   {
-   "at": 4.8,
+   "at": 4.9,
    "dur": 3.2,
    "text": "2027 GOAL: 40 CLIENTS",
    "style": "Accent"
@@ -154,7 +146,8 @@
  "end_card": "SUBSCRIBE\\NNEW VIDEOS TUE + FRI",
  "caption_fixes": {
   "calm it down": "comment down below",
-  "My angle of revenue": "My goal for revenue"
+  "My angle of revenue": "My goal for revenue",
+  "three clients": "40 clients"
  },
  "zoom_every_cut": true,
  "captions_burn": true,
@@ -166,9 +159,9 @@
    "dur": 1.1
   },
   {
-   "at": 3.0,
+   "at": 2.95,
    "text": "40 CLIENTS",
-   "dur": 1.1
+   "dur": 1.0
   },
   {
    "at": 136.5,

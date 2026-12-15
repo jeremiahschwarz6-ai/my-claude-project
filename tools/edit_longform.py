@@ -95,6 +95,8 @@ def build_segments(words, cfg):
                 if s < a - 0.05: nxt.append([s, a])
                 if e > b + 0.05: nxt.append([b, e])
         segs = nxt
+    if segs and segs[0][0] < 0.6 and not any(a <= 0.05 for a, b in removes):
+        segs[0][0] = 0.0  # never clip the very first word of the recording
     if cfg.get("end_at"):
         segs = [[s, min(e, cfg["end_at"])] for s, e in segs if s < cfg["end_at"]]
     return [x for x in segs if x[1] - x[0] >= 0.2]
