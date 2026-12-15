@@ -30,9 +30,14 @@ Hit the effort goals every week and the results follow. Each result goal has thr
 |---|---|---|---|---|
 | **YouTube subscribers** | 71 | 1,000 | **2,500** | 10,000 |
 | YouTube watch hours (12-month) | ~50 | 1,000 | **4,000** | 10,000 |
-| **@kesto_marketing followers** | *[add current]* | +1,000 | **+3,000** | +10,000 |
-| **@jeremiah.schwarz followers** | *[add current]* | +1,000 | **+3,000** | +10,000 |
+| **@kesto_marketing followers** | 11 | 1,000 | **3,000** | 10,000 |
+| **@jeremiah.schwarz followers** | 1,082 | 2,500 | **5,000** | 12,000 |
 | Email/SMS list (people who opted in) | 0 | 250 | **1,000** | 3,000 |
+
+**Use your personal account to grow Kesto.** @jeremiah.schwarz already has about 100× the followers of @kesto_marketing (1,082 vs 11). Feed people across:
+- Post business Reels as **Instagram Collab posts** from both accounts, so they show up to both audiences.
+- Tag @kesto_marketing in your personal bio.
+- Every few weeks, post a personal Story saying "I post the business stuff over at @kesto_marketing".
 
 The YouTube Target is chosen on purpose: **1,000 subscribers + 4,000 watch hours** is the bar to join the YouTube Partner Program, which lets you earn money from ads. That makes it a good, clear milestone for the year.
 
@@ -46,12 +51,12 @@ The YouTube Target is chosen on purpose: **1,000 subscribers + 4,000 watch hours
 Calls booked is the number to watch most closely. Followers are only useful if some of them become calls.
 
 ### Quarterly checkpoints (Target path)
-| By | YouTube subs | IG followers (each, gained) | Calls booked (to date) | What should be true |
-|---|---|---|---|---|
-| **Mar 31 (Q1)** | 300 | +400 | 10 | Weekly system running smoothly; first business video passes 1k views |
-| **Jun 30 (Q2)** | 800 | +1,000 | 35 | Hook rate improving; first client result on camera |
-| **Sep 30 (Q3)** | 1,500 | +2,000 | 75 | 1k subs passed; a booking link on every video |
-| **Dec 31 (Q4)** | 2,500 | +3,000 | 120 | 4k watch hours; content is a steady source of new clients |
+| By | YouTube subs | @kesto_marketing | @jeremiah.schwarz | Calls booked (to date) | What should be true |
+|---|---|---|---|---|---|
+| **Mar 31 (Q1)** | 300 | 300 | 1,500 | 10 | Weekly system running smoothly; first business video passes 1k views |
+| **Jun 30 (Q2)** | 800 | 1,000 | 2,500 | 35 | Hook rate improving; first client result on camera |
+| **Sep 30 (Q3)** | 1,500 | 2,000 | 3,700 | 75 | 1k subs passed; a booking link on every video |
+| **Dec 31 (Q4)** | 2,500 | 3,000 | 5,000 | 120 | 4k watch hours; content is a steady source of new clients |
 
 **How to read the checkpoints:** growth on a new channel is slow and then speeds up. Q1 will feel flat, and that's normal. The quarterly review is where we change direction: double down on the topics that worked, drop the ones that didn't.
 
