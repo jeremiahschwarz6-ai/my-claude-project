@@ -4,7 +4,7 @@ Average view duration = watch time ÷ views. "Short" and "Long" are inferred fro
 
 ## Snapshot
 - **Lifetime:** 18,594 views · 49.8 watch hours · 71 subscribers · 4,840 impressions · 3.37% CTR
-- **The 6 videos in the export** (Oct 27 – Dec 12, 2026) account for **413 of those views**. The other ~18k come from content not in this table (older, private or deleted videos?).
+- **The 6 videos in the export** (Oct 27 – Dec 12, 2026) account for **413 of those views**. The other ~18k came from older videos that have since been deleted. The channel is effectively a fresh start, rebranding for 2027.
 - **Current content:** personal growth, faith, "starting my journey". **No business, CRM or automation videos yet.**
 
 ## Per-video
