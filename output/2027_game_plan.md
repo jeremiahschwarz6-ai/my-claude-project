@@ -3,6 +3,7 @@
 **Mission:** sign **40 clients at $2,500/month by Dec 31, 2027** for your AI operations systems (instant lead response, qualification and booking inside the CRM a client already uses), sold to brokerages, mortgage lenders and other high-ticket service teams. A personal brand gets the attention, and outreach plus content fill the calendar.
 
 **How to use this plan:**
+
 - **Every day:** run the Daily Playbook below. Only that section.
 - **Every Friday:** do the Weekly Review.
 - **First Monday of each month:** do the Monthly Review.
@@ -10,7 +11,7 @@
 
 ---
 
-## ✅ THE DAILY PLAYBOOK
+## THE DAILY PLAYBOOK
 
 ### Every weekday (Mon–Fri): about 3 hours of focused work
 | # | Block | Time | What to do | Done = |
@@ -30,7 +31,7 @@
 ### Weekly rhythm
 | Day | Extra focus (on top of the daily blocks) |
 |---|---|
-| **Mon** | 🎥 **Record Day** (morning): film long-form video A (business) + video B (founder), then a 45-min Shorts Batch (8–10 hooks from section 5). Send files to Drive, and I edit. Do outreach in the afternoon. |
+| **Mon** | **Record Day** (morning): film long-form video A (business) + video B (founder), then a 45-min Shorts Batch (8–10 hooks from section 5). Send files to Drive, and I edit. Do outreach in the afternoon. |
 | **Tue** | Long-form A goes live. Share it in your outreach as proof ("made this for teams like yours"). |
 | **Wed** | Outreach push: **+10 extra messages** (20 total). Ask any current client for 2 referrals. |
 | **Thu** | Review my edits of video B and its Shorts. Reach out to 1 partner (CRM consultant, brokerage coach, lender network). |
@@ -39,6 +40,7 @@
 | **Sun** | Rest. Plan next Monday's 2 video topics + pick 8–10 hooks. |
 
 ### Weekly Review (Friday, 30 min)
+
 1. Add up the week: messages sent, calls booked, calls taken, clients closed, posts.
 2. Compare to weekly pace: **50+ messages · 4 calls · ~1 client · 2 long + 15–20 Shorts**.
 3. Which Short got the most views? Make 2 more like it next week.
@@ -46,6 +48,7 @@
 5. Pick next week's 2 long-form topics from section 4.
 
 ### Monthly Review (first Monday, 60 min)
+
 1. Pull the YouTube Studio export (same steps as before: Lifetime + last 28 days). I'll analyze it.
 2. Update the **Scoreboard**: clients, MRR, calls, followers. On pace for the quarterly checkpoint?
 3. **Behind?** Raise outreach first: 15 messages a day instead of 10. Outreach is the fastest lever.
@@ -66,10 +69,12 @@
 ## The 2027 scoreboard: where we're aiming by Dec 31, 2027
 
 There are two kinds of goals here:
+
 - **Effort goals** are things you fully control, like videos posted.
 - **Result goals** are what the audience decides, like followers and calls.
 
 Hit the effort goals every week and the results follow. Each result goal has three levels:
+
 - **Floor:** you're on track.
 - **Target:** a strong year.
 - **Stretch:** everything clicks.
@@ -92,6 +97,7 @@ Hit the effort goals every week and the results follow. Each result goal has thr
 | Email/SMS list (people who opted in) | 0 | 250 | **1,000** | 3,000 |
 
 **Use your personal account to grow Kesto.** @jeremiah.schwarz already has about 100× the followers of @kesto_marketing (1,082 vs 11). Feed people across:
+
 - Post business Reels as **Instagram Collab posts** from both accounts, so they show up to both audiences.
 - Tag @kesto_marketing in your personal bio.
 - Every few weeks, post a personal Story saying "I post the business stuff over at @kesto_marketing".
@@ -100,7 +106,7 @@ The YouTube Target is chosen on purpose: **1,000 subscribers + 4,000 watch hours
 
 ### Business goals (the ones that actually matter)
 
-## 🎯 THE GOAL: 40 paying clients by Dec 31, 2027
+## THE GOAL: 40 paying clients by Dec 31, 2027
 Offer: **$2,500/month recurring.** 40 clients × $2,500 = **$100,000 a month, or $1.2M a year.**
 
 | Goal | Floor | **Target** | Stretch |
@@ -120,16 +126,19 @@ The Floor is your original **$600K/year**. The Target clears both versions of th
 Signing about 3–4 clients a month from January means each one pays for several months of 2027, so cash collected lands around $650K.
 
 **Assumptions to check as you go:**
+
 - **20% close rate** is a guess. Log every call and whether it closed. After about 10 calls, we'll use your real number.
 - **Cancellations are left out.** Expect some clients to leave, so aim to sign about **46** to end the year with 40.
 - **Clients sign evenly from January.** If Q1 is slower, cash collected drops, but the Dec 31 client count still holds if you catch up.
 
 **Content won't bring all 200 calls.** The content plan targets 120. The other ~80 come from:
+
 - **Direct outreach:** DMs and emails to brokerages and lenders, using your videos as proof. This matters most in Q1–Q2, while content is still building.
 - **Referrals:** ask every client for 2 introductions.
 - **Partnerships:** CRM consultants, brokerage coaches and lender networks who can send you clients.
 
 **Delivery is the hidden limit.** 40 retainer clients plus 3–4 new builds a month is more than one person can do. Plan for:
+
 - a reusable build template by **Q1 end**
 - a first contractor by **~15 clients**
 - a support/ops person by **~30 clients**
@@ -222,6 +231,7 @@ Titles follow what your data showed: short, direct, first person, no hashtags. E
 Your data says **question hooks held attention best**, so most of these are questions or something that stops the scroll.
 
 **Business (→ YouTube Shorts + @kesto_marketing)**
+
 1. "How fast do you text a new lead back? Be honest."
 2. "Your leads aren't cold. You just answered too late."
 3. "If your assistant is the one following up, you're losing deals at 9pm."
@@ -234,6 +244,7 @@ Your data says **question hooks held attention best**, so most of these are ques
 10. "Here's the one automation every lender should have."
 
 **Founder (→ YouTube Shorts + @jeremiah.schwarz)**
+
 11. "I deleted my whole channel. Here's why."
 12. "What would you do if nobody was watching?"
 13. "Discipline isn't motivation. It's what you do when motivation's gone."
@@ -248,6 +259,7 @@ Your data says **question hooks held attention best**, so most of these are ques
 ## 6. Editing standards (applied by the workflow)
 
 **Long-form**
+
 - Open on the payoff line. No intro, no logo sting.
 - Cut every pause longer than 0.4s. Jump cuts are fine.
 - Change something on screen every 20–30s: a cut-in, a text card, a screen share or B-roll.
@@ -255,6 +267,7 @@ Your data says **question hooks held attention best**, so most of these are ques
 - End with a call to action that fits the pillar: business videos say "link to book a call", founder videos say "subscribe, I post Tue/Fri".
 
 **Shorts and Reels**
+
 - Hook in the first 2 seconds, and on screen as text too.
 - 20–40s, zero dead air, word-by-word captions.
 - End on a punchline or a loop (the last line leads back into the first).
@@ -278,6 +291,7 @@ Your data says **question hooks held attention best**, so most of these are ques
 ## 8. Outreach playbook (the ~80 calls content doesn't cover)
 
 **Who to contact:**
+
 - Owners and team leads at real estate brokerages and teams (5–50 agents)
 - Branch managers and loan officer team leads at mortgage lenders
 - Other high-ticket service owners with inbound leads: insurance, solar, home services
@@ -293,6 +307,7 @@ Your data says **question hooks held attention best**, so most of these are ques
 > Worth a 15-min call to see if it fits [Team name]?
 
 **Follow-up sequence** (if no reply):
+
 - **Day 3:** "Bumping this. Made a short video on exactly this problem: [link to your latest YouTube video]."
 - **Day 7:** "Last note from me. If response time ever becomes a priority, happy to show you what I'd build for [Team name]."
 - After that, stop. Move them to a "check back in 60 days" list.
