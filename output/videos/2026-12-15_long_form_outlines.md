@@ -9,53 +9,63 @@
 
 ---
 
-## VIDEO 1: Founder story
-# "I Deleted My Channel. Here's Why I'm Back."
-**Target length:** 7–10 min · **Pillar:** E (founder journey) · **Goes to:** YouTube (long form), then Shorts on YouTube + @jeremiah.schwarz
+## VIDEO 1: Founder / build in public
+# "My Goal: 40 Clients in 2027. Here's the Exact Plan."
+**Target length:** 8–10 min · **Pillar:** E (founder journey) + business · **Goes to:** YouTube (long form), then Shorts on YouTube + @jeremiah.schwarz + @kesto_marketing
 
-### 0:00 · HOOK (first 10 seconds, no intro)
-> **"I deleted almost every video I've ever made. This is what I'm building instead."**
+**Why this instead of "I deleted my channel":** your Dec 9 video already covers *why* you're starting. This one is the *what* and *how*: the goal, the numbers, the daily plan. It's the first episode of documenting the journey, and every future update video links back to it.
 
-Then straight into: "If you're new here, I'm Jeremiah. Here's the honest version of what happened."
+### 0:00 · HOOK (first 10 seconds)
+> **"In 2027, I'm going to sign 40 clients. Here's the exact plan, and I'm going to show you every step."**
 
-### 0:15 · 1. Why I deleted everything
-- What the old channel was, and why it didn't feel like you anymore
-- The real reason: chasing approval vs. building something with purpose
-- *Be honest here. This part is what makes people trust you.*
+Then: "If you watched my last video, you know *why* I'm doing this. This is *how*."
 
-**Shorts clip:** "Why I deleted my channel" (30–40s)
+### 0:20 · 1. The goal, in numbers
+- 40 clients, $100K a month by December 31
+- Hold up or point to the wall poster. Show it on camera.
+- "I'm saying this publicly on purpose. Now I can't hide from it."
 
-### 2:00 · 2. What changed
-- The moment or season that made you decide to start over
-- Faith and purpose: "I'm not doing this for people's approval anymore"
-- What you realized about discipline vs. motivation
+**Shorts clip:** "My 2027 goal, out loud" (20–30s)
 
-### 4:00 · 3. What I'm building now
-- Simple version: "I build AI systems for real estate teams and lenders that answer every new lead in under a minute, figure out if they're serious, and book the appointment for them."
-- Why it matters: businesses lose deals because nobody answers fast enough
-- *Keep it to about 60 seconds. This isn't a pitch, just context.*
+### 1:30 · 2. What I actually sell (simple version)
+- "I build AI systems for real estate teams and lenders that answer every new lead in under a minute, figure out if they're serious, and book the appointment."
+- Who it's for and why it matters (60 seconds max)
 
-**Shorts clip:** "What I'm building" (30s) → also @kesto_marketing
+**Shorts clip:** "What I do in 30 seconds" → @kesto_marketing
 
-### 5:30 · 4. The 2027 goal (say it out loud)
-- "My goal for 2027 is 40 clients."
-- Why you're saying it publicly: accountability
-- "I'm going to document the whole thing right here."
+### 3:00 · 3. Working backward: the math
+- 40 clients means about 200 sales calls, about 4 a week
+- 4 calls a week means about 50 outreach messages + 2 videos + daily Shorts
+- *Draw it on paper or a whiteboard: 40 → 200 → 4/week → daily habits*
+- "Big goals are just small daily numbers."
 
-**Shorts clip:** "The 2027 goal" (20–30s)
+**Shorts clip:** "Big goals = small daily numbers" (30–40s). This is likely your strongest clip.
 
-### 7:00 · 5. What to expect from this channel
-- 2 videos a week: Tuesdays and Fridays
-- Business breakdowns + the real journey (wins, losses, lessons)
-- Who it's for: business owners who want systems that work, and anyone starting over
+### 5:00 · 4. My daily non-negotiables
+Walk through the 5 checkboxes from the poster:
+1. Outreach first: 10 messages
+2. Post 2–3 Shorts
+3. Engage with comments and DMs
+4. Take and log every call
+5. Scorecard
+
+- "Monday is Record Day. Tuesday and Friday, new videos."
+
+**Shorts clip:** "My daily checklist" (30s)
+
+### 7:00 · 5. Why I'm documenting it
+- Accountability, and to show what building something real actually looks like
+- Faith and discipline: "Not for approval. For purpose." (one line is enough, since the last video covered this)
+- "Wins, losses, real numbers. All of it, here."
 
 ### 8:00 · CLOSE
-> **"If you're starting over too, subscribe. We'll do it together. I post every Tuesday and Friday."**
+> **"Check-in number one is in 30 days. Subscribe if you want to see if I actually hit it. New videos every Tuesday and Friday."**
 
-**On-screen text and B-roll cues for my edit (film these if you can):**
-- Deleted-videos screen (screen record your YouTube Studio)
-- You working: laptop, whiteboard, notebook (5–10 seconds each)
-- Text card: **"2027: 40 clients"**
+**On-screen text and B-roll cues for my edit:**
+- The wall poster (film it on the wall, slow push-in)
+- Text cards: **40 clients · 200 calls · 4/week**
+- Whiteboard or paper math, filmed from above
+- You at your desk sending outreach (5–10s)
 
 ---
 
@@ -121,11 +131,11 @@ Three steps. Put one text card on screen for each:
 ---
 
 ## After filming
-1. Upload both files to Google Drive, named like `2026-12-15_video1_deleted.mov` and `2026-12-15_video2_followup.mov`.
+1. Upload both files to Google Drive, named like `2026-12-15_video1_40clients.mov` and `2026-12-15_video2_followup.mov`.
 2. Tell me the file names.
 3. I'll send back for each video:
    - the edit plan (cuts, chapters, text cards)
    - titles and description
    - the Shorts cut list
 
-**Posting:** Video 1 goes live first (it introduces you), Video 2 a few days later.
+**Posting:** Video 1 goes live first (it sets up the journey), Video 2 a few days later.
