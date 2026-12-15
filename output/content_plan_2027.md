@@ -6,6 +6,57 @@
 
 ---
 
+## The 2027 scoreboard: where we're aiming by Dec 31, 2027
+
+There are two kinds of goals here:
+- **Effort goals** are things you fully control, like videos posted.
+- **Result goals** are what the audience decides, like followers and calls.
+
+Hit the effort goals every week and the results follow. Each result goal has three levels:
+- **Floor:** you're on track.
+- **Target:** a strong year.
+- **Stretch:** everything clicks.
+
+### Effort goals (you control these 100%)
+| Goal | For the year | Per week |
+|---|---|---|
+| Long-form YouTube videos | **100** (allows 4 weeks off) | 2 |
+| Shorts/Reels posted | **750+** | 15–20 |
+| Monday Record Days completed | **48** | 1 |
+| Comment replies | Every comment, within 24h | — |
+
+### Audience goals
+| Account | Now (Dec 2026) | Floor | Target | Stretch |
+|---|---|---|---|---|
+| **YouTube subscribers** | 71 | 1,000 | **2,500** | 10,000 |
+| YouTube watch hours (12-month) | ~50 | 1,000 | **4,000** | 10,000 |
+| **@kesto_marketing followers** | *[add current]* | +1,000 | **+3,000** | +10,000 |
+| **@jeremiah.schwarz followers** | *[add current]* | +1,000 | **+3,000** | +10,000 |
+| Email/SMS list (people who opted in) | 0 | 250 | **1,000** | 3,000 |
+
+The YouTube Target is chosen on purpose: **1,000 subscribers + 4,000 watch hours** is the bar to join the YouTube Partner Program, which lets you earn money from ads. That makes it a good, clear milestone for the year.
+
+### Business goals (the ones that actually matter)
+| Goal | Floor | Target | Stretch |
+|---|---|---|---|
+| **Sales calls booked from content** (total for the year) | 50 | **120** | 250 |
+| **New clients from content** | *[set once we know your close rate]* | | |
+| **Revenue from content-sourced clients** | *[set once we know your price]* | | |
+
+Calls booked is the number to watch most closely. Followers are only useful if some of them become calls.
+
+### Quarterly checkpoints (Target path)
+| By | YouTube subs | IG followers (each, gained) | Calls booked (to date) | What should be true |
+|---|---|---|---|---|
+| **Mar 31 (Q1)** | 300 | +400 | 10 | Weekly system running smoothly; first business video passes 1k views |
+| **Jun 30 (Q2)** | 800 | +1,000 | 35 | Hook rate improving; first client result on camera |
+| **Sep 30 (Q3)** | 1,500 | +2,000 | 75 | 1k subs passed; a booking link on every video |
+| **Dec 31 (Q4)** | 2,500 | +3,000 | 120 | 4k watch hours; content is a steady source of new clients |
+
+**How to read the checkpoints:** growth on a new channel is slow and then speeds up. Q1 will feel flat, and that's normal. The quarterly review is where we change direction: double down on the topics that worked, drop the ones that didn't.
+
+---
+
 ## 1. What each account is for
 
 | Account | Job | What goes there | Posting |
