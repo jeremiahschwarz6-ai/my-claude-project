@@ -84,7 +84,7 @@ Calls booked is the number to watch most closely. Followers are only useful if s
 - **Referrals:** ask every client for 2 introductions.
 - **Partnerships:** CRM consultants, brokerage coaches and lender networks who can send you clients.
 
-**Revenue checkpoints (Scenario C path):** about $60k by Mar 31, $200k by Jun 30, $380k by Sep 30, **$600k+ by Dec 31**. It speeds up as retainers stack.
+**Revenue checkpoints (Scenario C path):** about $80k by Mar 31, $200k by Jun 30, $380k by Sep 30, **$600k+ by Dec 31**. It speeds up as retainers stack.
 
 ### Quarterly checkpoints (Target path)
 | By | YouTube subs | @kesto_marketing | @jeremiah.schwarz | Calls booked (to date) | What should be true |
