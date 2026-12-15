@@ -1,8 +1,65 @@
-# 2027 Content Plan: Personal Brand → Clients
+# 2027 Game Plan: 40 Clients · $100K/Month · Personal Brand
 
-**Goal:** build a personal brand that brings in clients for your AI operations systems (instant lead response, qualification and booking inside the CRM a client already uses) among brokerages, mortgage lenders and other high-ticket service teams.
+**Mission:** sign **40 clients at $2,500/month by Dec 31, 2027** for your AI operations systems (instant lead response, qualification and booking inside the CRM a client already uses), sold to brokerages, mortgage lenders and other high-ticket service teams. A personal brand gets the attention, and outreach plus content fill the calendar.
 
-**Target cadence:** 2 long-form YouTube videos per week, 2–3 Shorts/Reels per day (about 15–20 per week).
+**How to use this plan:**
+- **Every day:** run the Daily Playbook below. Only that section.
+- **Every Friday:** do the Weekly Review.
+- **First Monday of each month:** do the Monthly Review.
+- Everything after the Playbook is the reference behind it: goals, ideas, standards.
+
+---
+
+## ✅ THE DAILY PLAYBOOK
+
+### Every weekday (Mon–Fri): about 3 hours of focused work
+| # | Block | Time | What to do | Done = |
+|---|---|---|---|---|
+| 1 | **Outreach** (most important) | 60–90 min, first thing | Send **10 new personal messages** to brokerage or lender owners/team leads (DM or email, template in section 8). Follow up with **5–10** people from earlier in the week. | 10 sent + follow-ups done |
+| 2 | **Post** | 15 min | Publish 2–3 Shorts/Reels (ideally scheduled ahead). Business clips go to YouTube + @kesto_marketing; founder clips go to YouTube + @jeremiah.schwarz. Post 1 personal Story. | 2–3 posted + 1 Story |
+| 3 | **Engage** | 20 min | Reply to every comment and DM. Comment on 5 posts from target buyers (brokers, lenders). | Inbox at zero |
+| 4 | **Sales calls** | As booked | Take every call. Right after: log it in the tracker (name, source, closed Y/N, objection). | Every call logged |
+| 5 | **Scorecard** | 5 min, end of day | Fill in today's line (below). | Line filled |
+
+**Daily scorecard** (copy one line per day into a note or sheet):
+
+| Date | Messages sent | Follow-ups | Posts | Calls booked | Calls taken | Clients closed |
+|---|---|---|---|---|---|---|
+| | /10 | /5 | /2–3 | | | |
+
+### Weekly rhythm
+| Day | Extra focus (on top of the daily blocks) |
+|---|---|
+| **Mon** | 🎥 **Record Day** (morning): film long-form video A (business) + video B (founder), then a 45-min Shorts Batch (8–10 hooks from section 5). Send files to Drive, and I edit. Do outreach in the afternoon. |
+| **Tue** | Long-form A goes live. Share it in your outreach as proof ("made this for teams like yours"). |
+| **Wed** | Outreach push: **+10 extra messages** (20 total). Ask any current client for 2 referrals. |
+| **Thu** | Review my edits of video B and its Shorts. Reach out to 1 partner (CRM consultant, brokerage coach, lender network). |
+| **Fri** | Long-form B goes live. **Weekly Review** (30 min, below). |
+| **Sat** | Shorts post on schedule. Light engagement only. |
+| **Sun** | Rest. Plan next Monday's 2 video topics + pick 8–10 hooks. |
+
+### Weekly Review (Friday, 30 min)
+1. Add up the week: messages sent, calls booked, calls taken, clients closed, posts.
+2. Compare to weekly pace: **50+ messages · 4 calls · ~1 client · 2 long + 15–20 Shorts**.
+3. Which Short got the most views? Make 2 more like it next week.
+4. Which outreach message got replies? Keep it. Drop the one that didn't.
+5. Pick next week's 2 long-form topics from section 4.
+
+### Monthly Review (first Monday, 60 min)
+1. Pull the YouTube Studio export (same steps as before: Lifetime + last 28 days). I'll analyze it.
+2. Update the **Scoreboard**: clients, MRR, calls, followers. On pace for the quarterly checkpoint?
+3. **Behind?** Raise outreach first: 15 messages a day instead of 10. Outreach is the fastest lever.
+4. **Ahead?** Raise the price for new clients or start hiring early.
+5. Check your real close rate (clients ÷ calls taken) and update the math.
+
+### Weekly pace = 40 clients by year end
+| Every week | Number |
+|---|---|
+| Outreach messages | **50–60** |
+| Sales calls taken | **4** |
+| New clients | **~1** (3–4 a month) |
+| Long-form videos | **2** |
+| Shorts/Reels | **15–20** |
 
 ---
 
@@ -214,3 +271,42 @@ Your data says **question hooks held attention best**, so most of these are ques
 | CTR | 3.37% | 5%+ |
 | Subscribers | 71 | Grow monthly. Pick your number after the first 30 days of data. |
 | **Booked calls from content** | — | **The metric that actually matters.** Ask every lead where they found you. |
+
+
+---
+
+## 8. Outreach playbook (the ~80 calls content doesn't cover)
+
+**Who to contact:**
+- Owners and team leads at real estate brokerages and teams (5–50 agents)
+- Branch managers and loan officer team leads at mortgage lenders
+- Other high-ticket service owners with inbound leads: insurance, solar, home services
+
+**Where to find them:** LinkedIn, Instagram, Zillow/Realtor team pages, local brokerage websites, lender branch pages.
+
+**The math:** 50 messages a week × 50 weeks = **2,500 messages**. At a guessed **3–5% that book a call**, that's about **75–125 calls**. That covers the ~80 calls content won't. Track your real rate, and if it's lower, send more messages or improve the message.
+
+**Message template** (personalize the first line every time):
+> Hey [Name], saw [specific thing: their recent listing / team growth / post].
+> Quick question: when a lead comes in at 9pm, how fast does someone on your team respond?
+> I build systems that text new leads back in under a minute, qualify them, and book the appointment straight into your CRM, without changing the tools you already use.
+> Worth a 15-min call to see if it fits [Team name]?
+
+**Follow-up sequence** (if no reply):
+- **Day 3:** "Bumping this. Made a short video on exactly this problem: [link to your latest YouTube video]."
+- **Day 7:** "Last note from me. If response time ever becomes a priority, happy to show you what I'd build for [Team name]."
+- After that, stop. Move them to a "check back in 60 days" list.
+
+**Referrals:** ask every new client at day 30, once they've seen results: "Who are 2 other team leads or lenders who'd want this?"
+
+**Partners:** CRM consultants, brokerage coaches and lender networks. Offer a referral fee (for example, one month's fee for each client they send).
+
+---
+
+## 9. Execution rules
+
+1. **Outreach before content.** Content builds trust over months, outreach books calls this week.
+2. **Every call gets logged.** Without the data, the goals are just guesses.
+3. **Behind pace means more outreach, not more planning.**
+4. **Consistency beats intensity.** 10 messages every day beats 100 on one day.
+5. **Ship it.** A posted 80% video beats a perfect unposted one.
