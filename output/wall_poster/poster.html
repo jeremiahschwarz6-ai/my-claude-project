@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2027 — 40 Clients</title>
+<style>
+  @page { size: Letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink:#111; --mute:#555; --line:#d6d6d6; --accent:#c8102e; --soft:#f4f4f4; }
+  html, body { width: 8.5in; height: 11in; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink);
+         padding: 0.4in 0.5in; display: flex; flex-direction: column; gap: 0.11in;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .eyebrow { font-size: 10pt; letter-spacing: .28em; font-weight: 700; color: var(--accent); text-transform: uppercase; }
+  h1 { font-size: 44pt; line-height: .95; font-weight: 900; letter-spacing: -.02em; }
+  h1 span { color: var(--accent); }
+  .sub { font-size: 12.5pt; color: var(--mute); margin-top: 6px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); border: 2px solid var(--ink); }
+  .stat { padding: 9px 10px; border-right: 1px solid var(--line); }
+  .stat:last-child { border-right: 0; }
+  .stat b { display: block; font-size: 21pt; font-weight: 900; line-height: 1; }
+  .stat small { font-size: 8pt; color: var(--mute); text-transform: uppercase; letter-spacing: .08em; }
+  h2 { font-size: 11pt; letter-spacing: .2em; text-transform: uppercase; font-weight: 800;
+       border-bottom: 2px solid var(--ink); padding-bottom: 4px; margin-bottom: 7px; }
+  h2 em { font-style: normal; color: var(--accent); }
+  .daily { display: grid; grid-template-columns: 1fr; gap: 5px; }
+  .task { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 10px;
+          padding: 4px 10px; background: var(--soft); }
+  .box { width: 16px; height: 16px; border: 2px solid var(--ink); }
+  .task p { font-size: 11pt; } .task p b { font-weight: 800; }
+  .task i { font-style: normal; font-size: 9pt; color: var(--mute); }
+  .task.top { background: #fdecef; } .task.top .box { border-color: var(--accent); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.25in; }
+  table { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
+  td, th { padding: 3px 6px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { font-size: 8pt; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); font-weight: 700; }
+  td.d { font-weight: 800; width: 38px; }
+  td.n { font-weight: 800; text-align: right; white-space: nowrap; }
+  .q td, .q th { text-align: center; white-space: nowrap; } .q td:first-child { text-align: left; font-weight: 800; }
+  .q tr.final td { font-weight: 900; color: var(--accent); }
+  .rules { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .rule { border-top: 3px solid var(--ink); padding-top: 5px; font-size: 9pt; line-height: 1.25; }
+  .rule b { display: block; font-size: 10pt; margin-bottom: 2px; }
+  .rule:first-child { border-color: var(--accent); }
+  footer { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end;
+           border-top: 2px solid var(--ink); padding-top: 8px; }
+  footer .quote { font-size: 15pt; font-weight: 900; }
+  footer .quote span { color: var(--accent); }
+  footer small { font-size: 8pt; color: var(--mute); text-align: right; line-height: 1.4; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">2027 · Locked in</div>
+  <h1><span>40</span> clients.<br>$100K/month.</h1>
+  <p class="sub">$2,500/month AI systems that answer, qualify and book leads for brokerages, lenders and high-ticket teams.</p>
+</header>
+
+<section class="stats">
+  <div class="stat"><b>40</b><small>Clients by Dec 31</small></div>
+  <div class="stat"><b>$100K</b><small>Monthly revenue</small></div>
+  <div class="stat"><b>200</b><small>Sales calls this year</small></div>
+  <div class="stat"><b>$600K+</b><small>Floor · never below</small></div>
+</section>
+
+<section>
+  <h2>Every weekday <em>· non-negotiable</em></h2>
+  <div class="daily">
+    <div class="task top"><div class="box"></div><p><b>Outreach:</b> 10 new personal messages + 5–10 follow-ups. Do it first.</p><i>60–90 min</i></div>
+    <div class="task"><div class="box"></div><p><b>Post:</b> 2–3 Shorts/Reels + 1 personal Story</p><i>15 min</i></div>
+    <div class="task"><div class="box"></div><p><b>Engage:</b> reply to every comment and DM, comment on 5 buyer posts</p><i>20 min</i></div>
+    <div class="task"><div class="box"></div><p><b>Calls:</b> take every call and log it (source · closed? · objection)</p><i>as booked</i></div>
+    <div class="task"><div class="box"></div><p><b>Scorecard:</b> write today's numbers down</p><i>5 min</i></div>
+  </div>
+</section>
+
+<section class="two">
+  <div>
+    <h2>The week</h2>
+    <table>
+      <tr><td class="d">MON</td><td><b>Record Day:</b> 2 long videos + 8–10 Shorts</td></tr>
+      <tr><td class="d">TUE</td><td>Long video A live → use it in outreach</td></tr>
+      <tr><td class="d">WED</td><td>Outreach push: 20 messages + ask for referrals</td></tr>
+      <tr><td class="d">THU</td><td>Review edits · contact 1 partner</td></tr>
+      <tr><td class="d">FRI</td><td>Long video B live · <b>Weekly Review</b></td></tr>
+      <tr><td class="d">SAT</td><td>Shorts on schedule · light engagement</td></tr>
+      <tr><td class="d">SUN</td><td>Rest · pick Monday's topics + hooks</td></tr>
+    </table>
+  </div>
+  <div>
+    <h2>Weekly pace</h2>
+    <table>
+      <tr><td>Outreach messages</td><td class="n">50–60</td></tr>
+      <tr><td>Sales calls taken</td><td class="n">4</td></tr>
+      <tr><td>New clients</td><td class="n">~1</td></tr>
+      <tr><td>Long-form videos</td><td class="n">2</td></tr>
+      <tr><td>Shorts / Reels</td><td class="n">15–20</td></tr>
+      <tr><td>Behind pace?</td><td class="n">More outreach</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Checkpoints</h2>
+  <table class="q">
+    <tr><th></th><th>Clients</th><th>MRR</th><th>Calls</th><th>YT subs</th><th>@kesto</th><th>@jeremiah</th></tr>
+    <tr><td>Mar 31</td><td>10</td><td>$25K</td><td>50</td><td>300</td><td>300</td><td>1,500</td></tr>
+    <tr><td>Jun 30</td><td>20</td><td>$50K</td><td>100</td><td>800</td><td>1,000</td><td>2,500</td></tr>
+    <tr><td>Sep 30</td><td>30</td><td>$75K</td><td>150</td><td>1,500</td><td>2,000</td><td>3,700</td></tr>
+    <tr class="final"><td>Dec 31</td><td>40</td><td>$100K</td><td>200</td><td>2,500</td><td>3,000</td><td>5,000</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Rules</h2>
+  <div class="rules">
+    <div class="rule"><b>Outreach first.</b>Content builds trust. Outreach books calls this week.</div>
+    <div class="rule"><b>Log every call.</b>No data, no decisions.</div>
+    <div class="rule"><b>Behind? Send more.</b>More outreach, not more planning.</div>
+    <div class="rule"><b>Every day.</b>10 a day beats 100 on one day.</div>
+    <div class="rule"><b>Ship it.</b>Posted at 80% beats perfect and unposted.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="quote">Not for approval. <span>For purpose.</span></div>
+  <small>Full plan: 2027 Game Plan<br>Weekly Review every Friday · Monthly Review 1st Monday</small>
+</footer>
+
+</body>
+</html>
