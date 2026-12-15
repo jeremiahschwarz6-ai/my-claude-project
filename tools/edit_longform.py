@@ -104,7 +104,7 @@ def assign_zoom(segs, cfg):
     levels, zg = cfg.get("zoom_levels", [1.0, 1.12]), cfg.get("zoom_gap_s", 0.6)
     z, out = 0, []
     for i, (s, e) in enumerate(segs):
-        if i and s - segs[i - 1][1] >= zg:
+        if i and (cfg.get("zoom_every_cut") or s - segs[i - 1][1] >= zg):
             z = (z + 1) % len(levels)
         out.append((s, e, levels[z]))
     return out
@@ -122,6 +122,20 @@ def mapper(segs):
                 return st + (t - s)
         return acc
     return m, acc
+
+def removes_for_caps(words, cfg, _cache={}):
+    k = id(cfg)
+    if k not in _cache:
+        _cache[k] = [find_phrase(words, r["near"], r["phrase"]) for r in cfg.get("remove", [])]
+    return _cache[k]
+
+def make_sfx(work):
+    w, h = os.path.join(work, "whoosh.wav"), os.path.join(work, "hit.wav")
+    run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "anoisesrc=d=0.5:c=pink:a=0.6:r=48000",
+         "-af", "highpass=f=400,lowpass=f=5000,afade=t=in:d=0.28:curve=exp,afade=t=out:st=0.28:d=0.22,volume=0.22,aformat=channel_layouts=stereo", w])
+    run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "sine=f=55:d=0.5:r=48000", "-f", "lavfi", "-i", "anoisesrc=d=0.08:c=white:a=0.5:r=48000",
+         "-filter_complex", "[0]afade=t=out:st=0.05:d=0.45,volume=0.9[a];[1]lowpass=f=2500,volume=0.4[b];[a][b]amix=inputs=2:normalize=0,aformat=channel_layouts=stereo", h])
+    return {"whoosh": w, "hit": h}
 
 def ts_ass(t):
     h, r = divmod(max(t, 0), 3600); mi, se = divmod(r, 60)
@@ -144,9 +158,11 @@ PlayResY: 1080
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Card,Inter Display Black,88,&H00FFFFFF,&H000000FF,&H00111111,&HB4000000,1,0,0,0,100,100,0,0,3,18,0,8,80,80,70,1
 Style: Accent,Inter Display Black,88,&H002E10C8,&H000000FF,&H00FFFFFF,&HB4FFFFFF,1,0,0,0,100,100,0,0,3,18,0,8,80,80,70,1
-Style: Quote,Inter Display Black,72,&H00FFFFFF,&H000000FF,&H002E10C8,&HB42E10C8,1,0,0,0,100,100,0,0,3,22,0,2,140,140,90,1
+Style: Quote,Inter Display Black,72,&H00FFFFFF,&H000000FF,&H002E10C8,&HB42E10C8,1,0,0,0,100,100,0,0,3,22,0,8,140,140,70,1
 Style: Chapter,Inter Display ExtraBold,40,&H00FFFFFF,&H000000FF,&H002E10C8,&HFF2E10C8,1,0,0,0,100,100,2,0,3,14,0,7,60,60,50,1
-Style: Sub,Inter Display ExtraBold,64,&H00FFFFFF,&H000000FF,&H00111111,&HB4000000,1,0,0,0,100,100,0,0,3,14,0,2,80,80,60,1
+Style: Sub,Inter Display Black,76,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,6,3,2,80,80,70,1
+Style: SlamBG,Inter Display Black,10,&H002E10C8,&H000000FF,&H002E10C8,&H002E10C8,1,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Slam,Inter Display Black,190,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -166,7 +182,18 @@ def main():
         a, b = cfg["cold_open"]
         cold = [(max(s, a), min(e, b), cfg.get("zoom_levels", [1.0, 1.12])[-1], True) for s, e, _ in segs if e > a and s < b]
         segs = cold + segs
+    sample = float(sys.argv[sys.argv.index("--sample") + 1]) if "--sample" in sys.argv else None
+    if sample:
+        acc, cut = 0.0, []
+        for g in segs:
+            if acc >= sample: break
+            cut.append(g); acc += g[1] - g[0]
+        segs = cut
     m, total = mapper(segs)
+    last_src = max(g[1] for g in segs if not (len(g) > 3 and g[3]))
+    cfg["overlays"] = [o for o in cfg.get("overlays", []) if o["at"] < last_src]
+    cfg["slams"] = [o for o in cfg.get("slams", []) if o["at"] < last_src]
+    cfg["chapters"] = [c for i, c in enumerate(cfg.get("chapters", [])) if i == 0 or c["at"] < last_src]
     src_len = words[-1]["e"]
     out_dir = cfg["out_dir"]; os.makedirs(out_dir, exist_ok=True)
     work = cfg["work_dir"]; os.makedirs(work, exist_ok=True)
@@ -185,6 +212,29 @@ def main():
     for o in cfg.get("overlays", []):
         t = m(o["at"]); d = o.get("dur", 3.0)
         ass.append(f"Dialogue: 2,{ts_ass(t)},{ts_ass(t + d)},{o.get('style', 'Card')},,0,0,0,,{POP}{o['text']}\n")
+    sfx_events = [(m(o["at"]), "whoosh") for o in cfg.get("overlays", [])] + [(c[0] + 0.2, "whoosh") for c in chapters[1:]]
+    for sl in cfg.get("slams", []):
+        t = m(sl["at"]); d = sl.get("dur", 1.1)
+        ass.append(f"Dialogue: 5,{ts_ass(t)},{ts_ass(t + d)},SlamBG,,0,0,0,,{{\\p1}}m 0 0 l 1920 0 1920 1080 0 1080{{\\p0}}\n")
+        ass.append(f"Dialogue: 6,{ts_ass(t)},{ts_ass(t + d)},Slam,,0,0,0,,{{\\fscx130\\fscy130\\t(0,120,\\fscx100\\fscy100)}}{sl['text']}\n")
+        sfx_events.append((t, "hit"))
+    if cfg.get("captions_burn"):
+        acc_c = 0.0
+        for s0, e0, *_ in segs:
+            sw = [w for w in words if s0 - 0.06 <= w["s"] < e0 - 0.04 and not any(a - .01 <= w["s"] and w["e"] <= b + .01 for a, b in removes_for_caps(words, cfg))]
+            ch_ = []
+            for k, w in enumerate(sw):
+                ch_.append(w)
+                if len(ch_) == 3 or w["w"].strip().endswith((".", ",", "?", "!")) or k == len(sw) - 1:
+                    st = acc_c + max(ch_[0]["s"], s0) - s0
+                    en = acc_c + min(sw[k + 1]["s"] if k + 1 < len(sw) else e0, e0) - s0
+                    txt = "".join(x["w"] for x in ch_).strip().upper().rstrip(".,")
+                    for f_, t_ in cfg.get("caption_fixes", {}).items():
+                        txt = txt.replace(f_.upper(), t_.upper())
+                    txt = " ".join("{\\c&H2E10C8&}" + t_ + "{\\c&HFFFFFF&}" if any(c.isdigit() for c in t_) else t_ for t_ in txt.split())
+                    ass.append(f"Dialogue: 1,{ts_ass(st)},{ts_ass(max(en, st + 0.15))},Sub,,0,0,0,,{{\\fad(40,0)\\t(0,90,\\fscx106\\fscy106)\\t(90,160,\\fscx100\\fscy100)}}{txt}\n")
+                    ch_ = []
+            acc_c += e0 - s0
     if cfg.get("end_card"):
         ass.append(f"Dialogue: 2,{ts_ass(total - 5)},{ts_ass(total)},Accent,,0,0,0,,{POP}{cfg['end_card']}\n")
     ass_path = os.path.join(work, "overlays.ass")
@@ -241,14 +291,33 @@ def main():
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", listf, "-c", "copy", joined])
 
     # overlays + loudness + final encode
-    name = cfg["name"] + ("_PREVIEW_720p" if preview else "_1080p")
+    name = cfg["name"] + ("_PREVIEW_720p" if preview else "_1080p") + ("_SAMPLE" if sample else "")
     final = os.path.join(out_dir, name + ".mp4")
     ass_esc = ass_path.replace(":", r"\:")
     vf = f"ass='{ass_esc}'" if not preview else f"scale=1920:1080,ass='{ass_esc}',scale={W}:{H}"
-    af = "highpass=f=80,acompressor=threshold=-24dB:ratio=3:attack=10:release=120:makeup=2,loudnorm=I=-14:TP=-1.5:LRA=9"
-    run(["ffmpeg", "-v", "error", "-y", "-i", joined, "-vf", vf, "-af", af,
-         "-c:v", "libx264", "-preset", preset, "-crf", crf, "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", final])
+    voice = "highpass=f=80,acompressor=threshold=-24dB:ratio=3:attack=10:release=120:makeup=2,loudnorm=I=-14:TP=-1.5:LRA=9"
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", joined]
+    if cfg.get("sfx") and sfx_events:
+        fx = make_sfx(work)
+        cmd += ["-i", fx["whoosh"], "-i", fx["hit"]]
+        ev_w = [t for t, k in sfx_events if k == "whoosh"]; ev_h = [t for t, k in sfx_events if k == "hit"]
+        parts = [f"[0:a]{voice}[v]"]
+        labels = ["[v]"]
+        if ev_w:
+            parts.append(f"[1:a]asplit={len(ev_w)}" + "".join(f"[w{i}]" for i in range(len(ev_w))))
+            for i, t in enumerate(ev_w):
+                d = int(max(t - 0.25, 0) * 1000); parts.append(f"[w{i}]adelay={d}|{d}[wd{i}]"); labels.append(f"[wd{i}]")
+        if ev_h:
+            parts.append(f"[2:a]asplit={len(ev_h)}" + "".join(f"[h{i}]" for i in range(len(ev_h))))
+            for i, t in enumerate(ev_h):
+                d = int(t * 1000); parts.append(f"[h{i}]adelay={d}|{d}[hd{i}]"); labels.append(f"[hd{i}]")
+        parts.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:duration=first,alimiter=limit=0.89[aout]")
+        cmd += ["-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[aout]", "-vf", vf]
+    else:
+        cmd += ["-vf", vf, "-af", voice]
+    cmd += ["-c:v", "libx264", "-preset", preset, "-crf", crf, "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", final]
+    run(cmd)
     print("wrote", final)
 
 if __name__ == "__main__":

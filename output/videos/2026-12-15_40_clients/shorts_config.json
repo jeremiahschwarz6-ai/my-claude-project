@@ -1,0 +1,32 @@
+{
+  "source": "/home/user/media/raw/IMG_8815.mov",
+  "transcript": "/home/user/media/work/transcript.json",
+  "audio_wav": "/home/user/media/work/audio16k.wav",
+  "work_dir": "/home/user/media/work/shorts",
+  "out_dir": "/home/user/media/out/shorts",
+  "gap_s": 0.22,
+  "pad_s": 0.08,
+  "focus_x": 0.48,
+  "caption_fixes": {},
+  "shorts": [
+    {"slug": "600k_math", "hook": "$600K SOUNDS IMPOSSIBLE.\\NHERE'S THE MATH.",
+     "start": {"near": 107.3, "phrase": "At first, when I looked at it"},
+     "end": {"near": 147.9, "phrase": "much more doable than I thought"},
+     "remove": [{"near": 123.0, "phrase": "I put down how many clients I would need if I was selling low ticket item or high ticket item and luckily, I switched over to the high ticket item."}]},
+    {"slug": "man_moving_luck", "hook": "A MAN THAT'S MOVING\\NWILL MEET HIS LUCK",
+     "start": {"near": 307.8, "phrase": "a man that's moving will meet his luck"},
+     "end": {"near": 333.0, "phrase": "be that type of person"}},
+    {"slug": "5_goals_not_100", "hook": "STOP WRITING\\N100 GOALS",
+     "start": {"near": 249.2, "phrase": "what I did differently"},
+     "end": {"near": 272.3, "phrase": "allow me to get there"}},
+    {"slug": "go_sell_it", "hook": "YOUR PRODUCT WILL\\NNEVER FEEL READY",
+     "start": {"near": 485.5, "phrase": "Don't give up because you feel like your product isn't perfect"},
+     "end": {"near": 508.4, "phrase": "make it as good as you can"}},
+    {"slug": "dont_wait_new_year", "hook": "DON'T WAIT\\NFOR JANUARY",
+     "start": {"near": 45.5, "phrase": "Last year, I had goals"},
+     "end": {"near": 79.2, "phrase": "I'm starting that process right now."}},
+    {"slug": "run_your_own_race", "hook": "STOP COMPARING\\NYOUR GOALS",
+     "start": {"near": 379.8, "phrase": "do not compare your goals"},
+     "end": {"near": 391.7, "phrase": "because that is super important."}}
+  ]
+}

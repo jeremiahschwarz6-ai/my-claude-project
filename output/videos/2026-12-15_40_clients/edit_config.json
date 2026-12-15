@@ -1,52 +1,194 @@
 {
-  "name": "40_clients_2027",
-  "source": "/home/user/media/raw/IMG_8815.mov",
-  "transcript": "/home/user/media/work/transcript.json",
-  "audio_wav": "/home/user/media/work/audio16k.wav",
-  "work_dir": "/home/user/media/work/v1",
-  "out_dir": "/home/user/media/out/v1",
-  "gap_s": 0.30,
-  "pad_s": 0.10,
-  "zoom_levels": [1.0, 1.12],
-  "zoom_gap_s": 0.6,
-  "zoom_focus": [0.48, 0.30],
-  "cold_open": [133.6, 150.2],
-  "remove": [
-    {"near": 0.0,   "phrase": "In 2027, I am going to be getting three clients and"},
-    {"near": 287.0, "phrase": "a whole three,"},
-    {"near": 347.2, "phrase": "and one of my,"},
-    {"near": 352.6, "phrase": "Like why did"},
-    {"near": 524.0, "phrase": "So this is super important for me to continue to grow as a YouTuber, to continue to grow as somebody who's trying to grow their brand, who's trying to grow their channel, who's trying to do a multitude of different things and"}
-  ],
-  "chapters": [
-    {"at": 4.8,   "title": "My 2027 goal"},
-    {"at": 30.8,  "title": "Don't wait for New Year's"},
-    {"at": 88.4,  "title": "Write it down, then break it down"},
-    {"at": 177.6, "title": "Why I finally started YouTube"},
-    {"at": 246.1, "title": "5 goals, not 100"},
-    {"at": 277.5, "title": "The content strategy"},
-    {"at": 301.2, "title": "A man that's moving meets his luck"},
-    {"at": 349.4, "title": "Why 40 clients"},
-    {"at": 377.2, "title": "Run your own race"},
-    {"at": 433.6, "title": "Stop waiting for perfect"},
-    {"at": 537.3, "title": "Start now"}
-  ],
-  "overlays": [
-    {"at": 4.8,   "dur": 3.2, "text": "2027 GOAL: 40 CLIENTS", "style": "Accent"},
-    {"at": 79.2,  "dur": 2.4, "text": "START NOW."},
-    {"at": 98.5,  "dur": 3.0, "text": "$600K REVENUE"},
-    {"at": 112.5, "dur": 3.4, "text": "BIG GOAL → SMALL NUMBERS"},
-    {"at": 135.0, "dur": 3.6, "text": "20 CLIENTS × $2,500/MO", "style": "Accent"},
-    {"at": 185.5, "dur": 3.0, "text": "1,000 YOUTUBE SUBS"},
-    {"at": 258.7, "dur": 3.0, "text": "5 GOALS > 100 GOALS", "style": "Accent"},
-    {"at": 284.0, "dur": 4.0, "text": "2 LONG VIDEOS / WEEK\\N2–3 SHORTS / DAY"},
-    {"at": 307.5, "dur": 4.2, "text": "\"A man that's moving\\Nwill meet his luck.\"", "style": "Quote"},
-    {"at": 338.6, "dur": 3.4, "text": "SURROUND YOURSELF WITH\\NPEOPLE WHO CHALLENGE YOU"},
-    {"at": 360.1, "dur": 3.6, "text": "JUNE: 20 CLIENTS\\NDEC: 40 CLIENTS", "style": "Accent"},
-    {"at": 383.0, "dur": 3.4, "text": "\"Run your own race.\"", "style": "Quote"},
-    {"at": 503.6, "dur": 2.6, "text": "GO SELL IT.", "style": "Accent"},
-    {"at": 550.6, "dur": 3.0, "text": "DON'T WAIT. START NOW."}
-  ],
-  "end_card": "SUBSCRIBE\\NNEW VIDEOS TUE + FRI",
-  "caption_fixes": {"calm it down": "comment down below", "My angle of revenue": "My goal for revenue"}
+ "name": "40_clients_2027_v2",
+ "source": "/home/user/media/raw/IMG_8815.mov",
+ "transcript": "/home/user/media/work/transcript.json",
+ "audio_wav": "/home/user/media/work/audio16k.wav",
+ "work_dir": "/home/user/media/work/v2",
+ "out_dir": "/home/user/media/out/v2",
+ "gap_s": 0.2,
+ "pad_s": 0.07,
+ "zoom_levels": [
+  1.0,
+  1.12,
+  1.25
+ ],
+ "zoom_gap_s": 0.6,
+ "zoom_focus": [
+  0.48,
+  0.3
+ ],
+ "cold_open": [
+  133.6,
+  150.2
+ ],
+ "remove": [
+  {
+   "near": 0.0,
+   "phrase": "In 2027, I am going to be getting three clients and"
+  },
+  {
+   "near": 287.0,
+   "phrase": "a whole three,"
+  },
+  {
+   "near": 347.2,
+   "phrase": "and one of my,"
+  },
+  {
+   "near": 352.6,
+   "phrase": "Like why did"
+  },
+  {
+   "near": 524.0,
+   "phrase": "So this is super important for me to continue to grow as a YouTuber, to continue to grow as somebody who's trying to grow their brand, who's trying to grow their channel, who's trying to do a multitude of different things and"
+  }
+ ],
+ "chapters": [
+  {
+   "at": 4.8,
+   "title": "My 2027 goal"
+  },
+  {
+   "at": 30.8,
+   "title": "Don't wait for New Year's"
+  },
+  {
+   "at": 88.4,
+   "title": "Write it down, then break it down"
+  },
+  {
+   "at": 177.6,
+   "title": "Why I finally started YouTube"
+  },
+  {
+   "at": 246.1,
+   "title": "5 goals, not 100"
+  },
+  {
+   "at": 277.5,
+   "title": "The content strategy"
+  },
+  {
+   "at": 301.2,
+   "title": "A man that's moving meets his luck"
+  },
+  {
+   "at": 349.4,
+   "title": "Why 40 clients"
+  },
+  {
+   "at": 377.2,
+   "title": "Run your own race"
+  },
+  {
+   "at": 433.6,
+   "title": "Stop waiting for perfect"
+  },
+  {
+   "at": 537.3,
+   "title": "Start now"
+  }
+ ],
+ "overlays": [
+  {
+   "at": 4.8,
+   "dur": 3.2,
+   "text": "2027 GOAL: 40 CLIENTS",
+   "style": "Accent"
+  },
+  {
+   "at": 79.2,
+   "dur": 2.4,
+   "text": "START NOW."
+  },
+  {
+   "at": 112.5,
+   "dur": 3.4,
+   "text": "BIG GOAL \u2192 SMALL NUMBERS"
+  },
+  {
+   "at": 135.0,
+   "dur": 3.6,
+   "text": "20 CLIENTS \u00d7 $2,500/MO",
+   "style": "Accent"
+  },
+  {
+   "at": 185.5,
+   "dur": 3.0,
+   "text": "1,000 YOUTUBE SUBS"
+  },
+  {
+   "at": 284.0,
+   "dur": 4.0,
+   "text": "2 LONG VIDEOS / WEEK\\N2\u20133 SHORTS / DAY"
+  },
+  {
+   "at": 307.5,
+   "dur": 4.2,
+   "text": "\"A man that's moving\\Nwill meet his luck.\"",
+   "style": "Quote"
+  },
+  {
+   "at": 338.6,
+   "dur": 3.4,
+   "text": "SURROUND YOURSELF WITH\\NPEOPLE WHO CHALLENGE YOU"
+  },
+  {
+   "at": 360.1,
+   "dur": 3.6,
+   "text": "JUNE: 20 CLIENTS\\NDEC: 40 CLIENTS",
+   "style": "Accent"
+  },
+  {
+   "at": 383.0,
+   "dur": 3.4,
+   "text": "\"Run your own race.\"",
+   "style": "Quote"
+  },
+  {
+   "at": 550.6,
+   "dur": 3.0,
+   "text": "DON'T WAIT. START NOW."
+  }
+ ],
+ "end_card": "SUBSCRIBE\\NNEW VIDEOS TUE + FRI",
+ "caption_fixes": {
+  "calm it down": "comment down below",
+  "My angle of revenue": "My goal for revenue"
+ },
+ "zoom_every_cut": true,
+ "captions_burn": true,
+ "sfx": true,
+ "slams": [
+  {
+   "at": 98.6,
+   "text": "$600K",
+   "dur": 1.1
+  },
+  {
+   "at": 3.0,
+   "text": "40 CLIENTS",
+   "dur": 1.1
+  },
+  {
+   "at": 136.5,
+   "text": "20 \u00d7 $2,500",
+   "dur": 1.2
+  },
+  {
+   "at": 258.7,
+   "text": "5 GOALS",
+   "dur": 1.0
+  },
+  {
+   "at": 367.5,
+   "text": "40",
+   "dur": 1.0
+  },
+  {
+   "at": 504.0,
+   "text": "GO SELL IT.",
+   "dur": 1.2
+  }
+ ]
 }
