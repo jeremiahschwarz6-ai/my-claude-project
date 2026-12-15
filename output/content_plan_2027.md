@@ -42,60 +42,51 @@ Hit the effort goals every week and the results follow. Each result goal has thr
 The YouTube Target is chosen on purpose: **1,000 subscribers + 4,000 watch hours** is the bar to join the YouTube Partner Program, which lets you earn money from ads. That makes it a good, clear milestone for the year.
 
 ### Business goals (the ones that actually matter)
-Offer: **$2,500/month recurring.** Clients are assumed to sign evenly through the year and keep paying (no cancellations).
 
-| Goal | Floor | Target | Stretch |
+## 🎯 THE GOAL: 40 paying clients by Dec 31, 2027
+Offer: **$2,500/month recurring.** 40 clients × $2,500 = **$100,000 a month, or $1.2M a year.**
+
+| Goal | Floor | **Target** | Stretch |
 |---|---|---|---|
-| **Sales calls booked from content** (total for the year) | 50 | **120** | 250 |
-| **New clients** (at a 20% close rate) | 10 | **24** | 50 |
-| **Monthly recurring revenue (MRR) on Dec 31** | $25,000 | **$60,000** | $125,000 |
-| **Annual run rate on Dec 31** (MRR × 12) | $300,000 | **$720,000** | $1,500,000 |
-| **Cash collected during 2027** | ~$160,000 | **~$390,000** | ~$810,000 |
+| **Paying clients on Dec 31** | 20 | **40** | 50 |
+| **Monthly recurring revenue (MRR) on Dec 31** | $50,000 | **$100,000** | $125,000 |
+| **Annual run rate on Dec 31** (MRR × 12) | $600,000 | **$1,200,000** | $1,500,000 |
+| **Cash collected during 2027** | ~$325,000 | **~$650,000** | ~$810,000 |
+| **Sales calls needed** (20% close rate) | 100 | **200** (~4 a week) | 250 |
+| ...from content | 50 | **120** | 150 |
+| ...from outreach, referrals and partners | 50 | **80** | 100 |
+
+The Floor is your original **$600K/year**. The Target clears both versions of the $600K goal: a $600K+ annual business **and** $600K+ actually collected in 2027.
 
 **How the money math works (working backward):**
-calls booked × close rate = clients, and clients × $2,500 = monthly revenue.
-For the Target: 120 calls × 20% = 24 clients, and 24 × $2,500 = **$60,000 a month**.
+40 clients ÷ 20% close rate = **200 sales calls**, about 4 a week.
+Signing about 3–4 clients a month from January means each one pays for several months of 2027, so cash collected lands around $650K.
 
-- **The 20% close rate is an assumption** until you track your real one. Log every call and whether it closed.
-- **Cancellations are left out.** Some clients will leave, so sign roughly 15% more than the number you need.
+**Assumptions to check as you go:**
+- **20% close rate** is a guess. Log every call and whether it closed. After about 10 calls, we'll use your real number.
+- **Cancellations are left out.** Expect some clients to leave, so aim to sign about **46** to end the year with 40.
+- **Clients sign evenly from January.** If Q1 is slower, cash collected drops, but the Dec 31 client count still holds if you catch up.
 
-Calls booked is the number to watch most closely. Followers are only useful if some of them become calls.
-
-### The big goal: $600,000+ in 2027
-
-**"$600K by the end of the year" can mean two different things, and they need different amounts of work:**
-
-| | **Goal 1: a $600K/year business by Dec 31** | **Goal 2: $600K actually collected in 2027** |
-|---|---|---|
-| What it means | On Dec 31 you're earning $50K a month, which is $600K a year | $600K lands in your bank account between Jan 1 and Dec 31 |
-| Paying clients on Dec 31 | **20** | **37** |
-| New clients per month | ~1.7 | ~3 |
-| Sales calls (20% close rate) | ~100 / year (~2 a week) | ~185 / year (~4 a week) |
-| Cash collected in 2027 | ~$325K | **~$600K** |
-| Monthly revenue on Dec 31 | $50K | ~$92K (~$1.1M a year) |
-| With ~15% cancellations, sign | ~23 | ~43 |
-
-**Why they're different:** money collected depends on *when* each client signs. A client who signs in January pays you 12 times in 2027, while one who signs in November pays twice. To have $600K in the bank by Dec 31, you need clients signed early and more of them.
-
-**The good news:** the content plan's Target (120 calls → 24 clients) **already beats Goal 1**, landing at $60K a month ($720K a year). For Goal 2, add direct outreach and referrals on top of content to get about 4 calls a week.
-
-**Don't rely on content alone.** Content takes months to build momentum, so Q1–Q2 clients should also come from:
-- **Direct outreach:** DMs and emails to brokerages and lenders, using your videos as proof.
+**Content won't bring all 200 calls.** The content plan targets 120. The other ~80 come from:
+- **Direct outreach:** DMs and emails to brokerages and lenders, using your videos as proof. This matters most in Q1–Q2, while content is still building.
 - **Referrals:** ask every client for 2 introductions.
 - **Partnerships:** CRM consultants, brokerage coaches and lender networks who can send you clients.
 
-**Delivery is the hidden limit.** 20–40 clients on monthly retainers means ongoing support plus 2–3 new builds a month. Plan for a reusable build template by mid-year, and probably a first contractor.
+**Delivery is the hidden limit.** 40 retainer clients plus 3–4 new builds a month is more than one person can do. Plan for:
+- a reusable build template by **Q1 end**
+- a first contractor by **~15 clients**
+- a support/ops person by **~30 clients**
 
-**Revenue checkpoints:**
-| By | Goal 1: clients / MRR | Goal 2: clients / MRR / cash collected so far |
-|---|---|---|
-| Mar 31 | 5 / $12.5K | 9 / $23K / ~$46K |
-| Jun 30 | 10 / $25K | 18 / $46K / ~$160K |
-| Sep 30 | 15 / $37.5K | 28 / $69K / ~$345K |
-| **Dec 31** | **20 / $50K** | **37 / $92K / ~$600K** |
+**Client and revenue checkpoints:**
+| By | Paying clients | MRR | Cash collected so far | Calls to date |
+|---|---|---|---|---|
+| Mar 31 (Q1) | 10 | $25,000 | ~$50,000 | 50 |
+| Jun 30 (Q2) | 20 | $50,000 | ~$175,000 | 100 |
+| Sep 30 (Q3) | 30 | $75,000 | ~$375,000 | 150 |
+| **Dec 31 (Q4)** | **40** | **$100,000** | **~$650,000** | **200** |
 
 ### Quarterly checkpoints (Target path)
-| By | YouTube subs | @kesto_marketing | @jeremiah.schwarz | Calls booked (to date) | What should be true |
+| By | YouTube subs | @kesto_marketing | @jeremiah.schwarz | Calls from content (to date) | What should be true |
 |---|---|---|---|---|---|
 | **Mar 31 (Q1)** | 300 | 300 | 1,500 | 10 | Weekly system running smoothly; first business video passes 1k views |
 | **Jun 30 (Q2)** | 800 | 1,000 | 2,500 | 35 | Hook rate improving; first client result on camera |
